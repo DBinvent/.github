@@ -11,7 +11,7 @@ data transfer, no code change, no vendor lock.
   (MIT): the protocol the levels of a cluster hierarchy use to exchange rows, the PostgreSQL extension, and YT lite - a
   node for one database that links to a cluster and syncs the tables you choose both ways: beside PostgreSQL, inside
   SQLite, or inside your application on Turso
-- [yt-cluster-tests](https://github.com/DBinvent/yt-cluster-tests) - YT Cluster's integration tests: the nightly suites,
+- [yt-cluster-lite/tests](https://github.com/DBinvent/yt-cluster-lite/tree/main/tests) - YT Cluster's integration tests: the nightly suites,
   Jepsen chaos testing, the security gate (Trivy, `cargo audit`) and the SBOMs of each release
 - [sge](https://github.com/DBinvent/sge) - **Schema Guard Enterprise**, schema management for PostgreSQL, MySQL and
   SQLite (MIT): versioned SQL scripts tracked like Flyway, a declarative schema with a `plan` phase like Terraform, dry
